@@ -45,6 +45,8 @@ At Escape, alongside our work on application discovery, API security, and Dynami
 
 - [PyMultiAuth-Archived](https://github.com/Escape-Technologies/py-multiauth), an open-source Python library that allows users to authenticate and reauthenticate automatically.
 
+- [Clewless](https://github.com/Escape-Technologies/clewless), an open-source decoy proxy that sits in front of your app to waste AI attackers' time and tokens while your regular routes run as usual
+
 
 ## 👀 Upcoming events & Resources 
 
